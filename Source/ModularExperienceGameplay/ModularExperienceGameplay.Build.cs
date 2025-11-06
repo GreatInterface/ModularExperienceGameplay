@@ -39,7 +39,9 @@ public class ModularExperienceGameplay : ModuleRules
 				"ModularGameplay",
 				"ModularGameplayActors",
 				"UMG",
-				"NetCore"
+				"NetCore",
+				"InputCore",
+				"ApplicationCore",
 			}
 			);
 			
@@ -55,7 +57,8 @@ public class ModularExperienceGameplay : ModuleRules
 				"GameplayMessageRuntime", 
 				"Slate",
 				"SlateCore", 
-				"UIExtension"
+				"UIExtension",
+				"AIModule"
 			}
 			);
 		

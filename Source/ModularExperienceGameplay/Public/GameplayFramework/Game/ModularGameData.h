@@ -20,5 +20,4 @@ public:
 
 	// Returns the loaded game data.
 	static const UModularGameData& Get();
-
 };

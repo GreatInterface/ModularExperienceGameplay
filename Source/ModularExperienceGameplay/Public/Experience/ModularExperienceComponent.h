@@ -36,6 +36,8 @@ class MODULAREXPERIENCEGAMEPLAY_API UModularExperienceComponent final : public U
 public:
 	explicit UModularExperienceComponent(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get());
 
+	static UModularExperienceComponent* FindModularExperienceComponent(const AGameStateBase* GS) { return GS->FindComponentByClass<UModularExperienceComponent>(); }
+
 	//~UActorComponent interface
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 	//~End of UActorComponent interface

@@ -1,13 +1,13 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
+﻿// Copyright Epic Games, Inc. All Rights Reserved.
 
-#include "UI/Foundation/EnhancedInputActionWidget.h"
+#include "UI/Foundation/ModularActionWidget.h"
 
 #include "CommonInputBaseTypes.h"
 #include "CommonInputSubsystem.h"
 #include "Engine/LocalPlayer.h"
 #include "EnhancedInputSubsystems.h"
 
-FSlateBrush UEnhancedInputActionWidget::GetIcon() const
+FSlateBrush UModularActionWidget::GetIcon() const
 {
 	// If there is an Enhanced Input action associated with this widget, then search for any
 	// keys bound to that action and display those instead of the default data table settings.
@@ -30,7 +30,7 @@ FSlateBrush UEnhancedInputActionWidget::GetIcon() const
 	return Super::GetIcon();
 }
 
-UEnhancedInputLocalPlayerSubsystem* UEnhancedInputActionWidget::GetEnhancedInputSubsystem() const
+UEnhancedInputLocalPlayerSubsystem* UModularActionWidget::GetEnhancedInputSubsystem() const
 {
 	const UWidget* BoundWidget = DisplayedBindingHandle.GetBoundWidget();
 	if (const ULocalPlayer* BindingOwner = BoundWidget ? BoundWidget->GetOwningLocalPlayer() : GetOwningLocalPlayer())

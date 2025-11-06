@@ -10,8 +10,8 @@
 class FSubsystemCollectionBase;
 class UObject;
 
-UCLASS()
-class UModularUIManagerSubsystem : public UGameUIManagerSubsystem
+UCLASS(Abstract)
+class MODULAREXPERIENCEGAMEPLAY_API UModularUIManagerSubsystem : public UGameUIManagerSubsystem
 {
 	GENERATED_BODY()
 

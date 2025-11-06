@@ -3,6 +3,7 @@
 
 #include "GameplayFramework/PawnComponent/ModularPawnExtensionComponent.h"
 
+#include "AIController.h"
 #include "Components/GameFrameworkComponentDelegates.h"
 #include "Components/GameFrameworkComponentManager.h"
 #include "GameFramework/Controller.h"
@@ -148,8 +149,10 @@ bool UModularPawnExtensionComponent::CanChangeInitState(UGameFrameworkComponentM
 	}
 	if (CurrentState == ModularGameplayTags::InitState_Spawned && DesiredState == ModularGameplayTags::InitState_DataAvailable)
 	{
+		bool bIsBot = GetController<AAIController>() != nullptr;
+		
 		// Pawn data is required.
-		if (!PawnData)
+		if (!bIsBot && !PawnData)
 		{
 			return false;
 		}

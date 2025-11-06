@@ -23,10 +23,6 @@ public:
 protected:
 	void OnPreClientTravelToSession(FString& URL);
 
-	/**
-	 *	@ingroup UCommonGameInstance
-	 *	@{
-	 */
 public:
 	virtual void Init() override;
 };
